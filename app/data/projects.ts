@@ -65,6 +65,15 @@ export const projects: Project[] = [
     link: 'https://transporteri.rs/',
   },
   {
+    id: 13,
+    img: vinauto,
+    slug: 'vin-auto-021',
+    title: 'Vin Auto 021',
+    categories: ['website'],
+    tech: ['NEXT.js', 'React', 'SCSS'],
+    link: 'https://vinauto021.rs/',
+  },
+  {
     id: 3,
     img: strn,
     slug: 'strn',
@@ -144,15 +153,6 @@ export const projects: Project[] = [
     categories: ['website'],
     tech: ['NEXT.js', 'React', 'SCSS'],
     link: 'https://nenadprevoz.rs/',
-  },
-  {
-    id: 13,
-    img: vinauto,
-    slug: 'vin-auto-021',
-    title: 'Vin Auto 021',
-    categories: ['website'],
-    tech: ['NEXT.js', 'React', 'SCSS'],
-    link: 'https://vinauto021.rs/',
   },
 ];
 
