@@ -30,6 +30,8 @@ export type Project = {
   link: string;
   // App Store and Google Play pages, shown next to the main link for mobile apps.
   stores?: { appStore: string; googlePlay: string };
+  // Shown on the home page, independent of the order of the full list.
+  featured?: boolean;
 };
 
 export const projects: Project[] = [
@@ -45,6 +47,7 @@ export const projects: Project[] = [
       appStore: 'https://apps.apple.com/gb/app/itvoddsfinder/id6759786536',
       googlePlay: 'https://play.google.com/store/apps/details?id=com.funteron.itvoddsfinder',
     },
+    featured: true,
   },
   {
     id: 1,
@@ -54,6 +57,7 @@ export const projects: Project[] = [
     categories: ['webApp'],
     tech: ['Laravel', 'Svelte', 'MySql', 'REST API'],
     link: 'https://nourishmates.com/',
+    featured: true,
   },
   {
     id: 2,
@@ -63,6 +67,7 @@ export const projects: Project[] = [
     categories: ['webApp'],
     tech: ['Laravel', 'MySql', 'React', 'PHPUnit'],
     link: 'https://transporteri.rs/',
+    featured: true,
   },
   {
     id: 13,
@@ -81,6 +86,7 @@ export const projects: Project[] = [
     categories: ['website'],
     tech: ['NEXT.js', 'React', 'Tailwind CSS', 'API Integration'],
     link: 'https://strn-dev.com/',
+    featured: true,
   },
   {
     id: 4,
@@ -155,6 +161,8 @@ export const projects: Project[] = [
     link: 'https://nenadprevoz.rs/',
   },
 ];
+
+export const featuredProjects = projects.filter((project) => project.featured);
 
 export function getProject(slug: string) {
   return projects.find((project) => project.slug === slug);

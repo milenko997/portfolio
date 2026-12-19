@@ -1,13 +1,11 @@
 import { useTranslations } from 'next-intl';
-import { projects } from '@/app/data/projects'
+import { featuredProjects } from '@/app/data/projects'
 import { Link } from '@/i18n/navigation';
 import ProjectCard from '@/app/components/projectCard';
 import styles from './projects.module.scss';
 
 const Projects = () => {
     const t = useTranslations('projects');
-    const featured = projects.slice(0, 4);
-
     return (
         <section id="projects" className={styles.projects}>
             <div className="container">
@@ -17,7 +15,7 @@ const Projects = () => {
             </div>
 
             <div className={styles.projectsGrid}>
-                {featured.map((project) => (
+                {featuredProjects.map((project) => (
                     <ProjectCard key={project.id} project={project} />
                 ))}
             </div>
