@@ -11,6 +11,7 @@ import decem from '@/assets/images/decem.png';
 import barkop from '@/assets/images/barkop.png';
 import nenadprevoz from '@/assets/images/nenadprevoz.png';
 import itvoddsfinder from '@/assets/images/itvoddsfinder.png';
+import vinauto from '@/assets/images/vinauto.png';
 
 export type ProjectCategory = 'webApp' | 'mobileApp' | 'website' | 'ecommerce';
 
@@ -143,6 +144,15 @@ export const projects: Project[] = [
     categories: ['website'],
     tech: ['NEXT.js', 'React', 'SCSS'],
     link: 'https://nenadprevoz.rs/',
+  },
+  {
+    id: 13,
+    img: vinauto,
+    slug: 'vin-auto-021',
+    title: 'Vin Auto 021',
+    categories: ['website'],
+    tech: ['NEXT.js', 'React', 'SCSS'],
+    link: 'https://vinauto021.rs/',
   },
 ];
 

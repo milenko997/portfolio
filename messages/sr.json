@@ -160,6 +160,15 @@
       "solution": [
         "Napravio sam ga u Next.js-u i React-u, sa SCSS rasporedom prilagođenim telefonima i dugmićima za direktan poziv na celoj stranici."
       ]
+    },
+    "vin-auto-021": {
+      "summary": "Sajt stanice za tehnički pregled i registraciju vozila u Novom Sadu, sa online zakazivanjem i kalkulatorom cene registracije.",
+      "industry": "Tehnički pregled vozila",
+      "role": "Web Developer",
+      "challenge": "Vozači žele da znaju šta da ponesu, koliko košta registracija i kada mogu da dođu, pa je sajt trebalo brzo da odgovori na sve to sa telefona i da zakazivanje ili poziv budu logičan sledeći korak.",
+      "solution": [
+        "Napravio sam ga u Next.js-u, React-u i SCSS-u, sa jasnim delovima za svaku uslugu, postupak u tri koraka i potrebna dokumenta, ugrađenim online zakazivanjem i kalkulatorom cene registracije, i dugmićima za direktan poziv na celoj stranici."
+      ]
     }
   },
   "projectPage": {

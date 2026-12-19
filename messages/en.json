@@ -160,6 +160,15 @@
       "solution": [
         "I built it with Next.js and React, with a mobile-first SCSS layout and click-to-call actions throughout the page."
       ]
+    },
+    "vin-auto-021": {
+      "summary": "Website for a vehicle inspection and registration station in Novi Sad, with online booking and a registration cost calculator.",
+      "industry": "Vehicle Inspection",
+      "role": "Web Developer",
+      "challenge": "Drivers want to know what to bring, what registration will cost and when they can come in, so the site had to answer all of that quickly on a phone and make booking or calling the station the obvious next step.",
+      "solution": [
+        "I built it with Next.js, React and SCSS, with clear sections for every service, the three-step process and the required documents, integrated online booking and a registration cost calculator, and call buttons throughout the page."
+      ]
     }
   },
   "projectPage": {
