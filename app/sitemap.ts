@@ -1,5 +1,4 @@
 import { MetadataRoute } from 'next'
-import { projects } from '@/app/data/projects'
 import { routing } from '@/i18n/routing'
 import { languageAlternates, localizedUrl } from '@/i18n/metadata'
 
@@ -18,6 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entries('/', 'monthly', 1),
     ...entries('/projects', 'monthly', 0.8),
-    ...projects.flatMap((project) => entries(`/projects/${project.slug}`, 'yearly', 0.6)),
+    // Project pages are noindex, so they are left out of the sitemap.
   ]
 }

@@ -41,6 +41,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'website',
     },
     twitter: { card: 'summary_large_image', title, description, images: [project.img.src] },
+    // Keep case studies out of search results so they don't compete with the clients' own sites.
+    // Links are still followed, and robots.txt must keep allowing these pages so crawlers can see this.
+    robots: { index: false, follow: true },
   };
 }
 
